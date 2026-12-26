@@ -26,7 +26,7 @@ const Header = () => {
               href="/"
             >
               <img 
-                src="/images/logo.jpg" 
+                src="/images/logo.jpg?v=2" 
                 alt="Logo del Dr. Willmer Obregón" 
                 className="h-16 md:h-20 w-auto object-contain"
               />
