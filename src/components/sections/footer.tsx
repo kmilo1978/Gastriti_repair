@@ -113,7 +113,7 @@ const Footer = () => {
           
           <div className="opacity-80">
             <Image 
-              src="/images/logo-footer.jpg?v=2" 
+              src="/images/logo-footer.jpg" 
               alt="Logo Dr. Willmer Obregón" 
               width={180} 
               height={50}
