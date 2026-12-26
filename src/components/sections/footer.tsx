@@ -113,7 +113,7 @@ const Footer = () => {
           
           <div className="opacity-80">
             <Image 
-              src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/d1704aa7-153e-49e3-b4b6-de0676c393f3-gastritis-internistamedellin-com/assets/icons/logotipo-1769353677967-3.png" 
+              src="/images/logo-footer.jpg" 
               alt="Logo Dr. Willmer Obregón" 
               width={180} 
               height={50}

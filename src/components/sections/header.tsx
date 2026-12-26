@@ -26,7 +26,7 @@ const Header = () => {
               href="/"
             >
               <img 
-                src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/d1704aa7-153e-49e3-b4b6-de0676c393f3-gastritis-internistamedellin-com/assets/images/wilmer-obregon-logo-DT1tnFmb-1-1-1-1.png" 
+                src="/images/logo.jpg" 
                 alt="Logo del Dr. Willmer Obregón" 
                 className="h-14 md:h-16 w-auto object-contain"
                 width={205}

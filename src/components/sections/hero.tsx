@@ -83,7 +83,7 @@ const Hero = () => {
                 <img 
                   alt="Dr. Willmer Obregón internista Medellín consulta gastritis y colon irritable" 
                   className="h-full w-full object-cover object-center" 
-                    src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/d1704aa7-153e-49e3-b4b6-de0676c393f3/Consulta-para-Gastritis-1772647810599.webp?width=8000&height=8000&resize=contain"
+                    src="/images/consulta-gastritis.webp"
                 />
               </div>
               

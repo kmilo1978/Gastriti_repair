@@ -34,7 +34,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Physician",
               "name": "Dr. Willmer Obregón",
-              "image": "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/d1704aa7-153e-49e3-b4b6-de0676c393f3/Dr.-Willmer-Obregon-1772655452848.jpg",
+              "image": "/images/dr-willmer-obregon.jpg",
               "url": "https://internistamedellin.com",
               "telephone": "+573053979628",
               "address": {
