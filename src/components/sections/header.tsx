@@ -28,9 +28,7 @@ const Header = () => {
               <img 
                 src="/images/logo.jpg" 
                 alt="Logo del Dr. Willmer Obregón" 
-                className="h-14 md:h-16 w-auto object-contain"
-                width={205}
-                height={64}
+                className="h-16 md:h-20 w-auto object-contain"
               />
             </a>
 
